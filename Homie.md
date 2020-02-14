@@ -1,1 +1,1 @@
-Welcome to the Orange_Tutorial - Homie!
+Welcome to the Orange_Tutorial - [[HHH|Homie]]!
