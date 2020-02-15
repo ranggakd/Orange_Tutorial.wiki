@@ -1,3 +1,7 @@
 ## Navigasi
-1. [[Awal|Home]]  
-2. [[Tutorial Instalasi|Instalasi]]
+- [[Awal|Home]]  
+
+### Persiapan
+- [[Tutorial Instalasi|Instalasi]]
+
+### Eksplorasi
