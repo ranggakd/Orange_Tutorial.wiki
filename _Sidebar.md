@@ -1,4 +1,3 @@
 ## Navigasi
----
 1. [[Awal|Home]]  
-2. [[Awalnya kan|My_Homie]]
+2. [[Tutorial Instalasi|Instalasi]]
