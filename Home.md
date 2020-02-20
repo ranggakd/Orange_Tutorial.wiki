@@ -7,3 +7,8 @@
 ### Pengenalan
 
 ### Eksplorasi
+
+### Referensi
+[Wikipedia[|https://en.wikipedia.org/wiki/Orange_(software)]]  
+[[Youtube|https://www.youtube.com/channel/UClKKWBe2SCAEyv7ZNGhIe4g]]  
+[[Website|https://orange.biolab.si/]]
