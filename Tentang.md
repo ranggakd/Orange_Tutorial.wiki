@@ -10,7 +10,7 @@
 ### Orange
 Orange adalah _toolkit_ visualisasi data, pembelajaran mesin (_machine learning_) dan penambangan data (_data mining_) yang bersifat _open source_. Fiturnya adalah pemrograman visual (_visual programming front-end_) untuk analisis data secara eksploratif dan visualisasi data yang interaktif.  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Workflow-Orange3.png/800px-Workflow-Orange3.png)  
-Komponen Orange dinamakan _widget_ dan merupakan pembentuk _workflow_ di Orange. _Visual programming_ dilakukan melalui _workflow_ di antarmuka dengan menghubungkan _widget_. Untuk pengguna ahli dapat menggunakan Orange sebagai _library_ Python untuk manipulasi data dan alternatif widget.
+Komponen Orange dinamakan _widget_ dan merupakan pembentuk _workflow_ di Orange. _Visual programming_ dilakukan melalui _workflow_ di antarmuka dengan menghubungkan _widget_. Untuk pengguna yang berpengalaman dapat menggunakan Orange sebagai _library_ Python untuk manipulasi data dan alternatif widget.
 
 ### Fitur
 Orange berisi antarmuka kanvas dimana pengguna daoat meletakkan _widget_ dan membuat _workflow_ analisis data.  
@@ -18,7 +18,7 @@ Secara umum bagian meja kerja Orange meliputi:
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/fitur.png)
 * __Canvas__: grafik _frond-end_ sebagai tempat _workflow_ analisis data
 * __Kumpulan _Widget___:
-    * __Data__: _widget_ utnuk input data, filter data, _sampling_, imputasi dan seleksi fitur
+    * __Data__: _widget_ untuk input data, filter data, _sampling_, imputasi dan seleksi fitur
     * __Visualize__: _widget_ untuk visualisasi secara umum (_box plot, histograms, scatter plot_) dan visualisasi data multivariat (_mosaic display, sieve diagram_)
     * __Model__: serangkaian _widget_ dari pembelajaran mesin _supervised_ untuk klasifikasi dan regresi
     * __Evaluate__: _widget_ untuk mengukur performa model yang terdiri dari _cross-validation, sampling-based procedures,_ dan _reliability estimation_
