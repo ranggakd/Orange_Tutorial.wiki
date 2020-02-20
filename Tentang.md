@@ -54,4 +54,6 @@ Untuk pertanyaan mengenai bagian _scripting_ Python Orange bisa menelusuri melal
 [[Github Orange|https://github.com/biolab/orange3]] - Repository Github Orange  
 [[Dokumentasi Python3 Orange|https://docs.biolab.si//3/data-mining-library/]] - Dokumentasi untuk pengguna berpengalaman yang menggunakan Orange dalam _script_ Python3  
 [[Dokumentasi Pengembangan GUI Orange|https://orange-development.readthedocs.io/]] - Dokumentasi untuk pengguna berpengalaman mengenai GUI development dengan Python di Orange  
-[[Catatan Workshop Orange|http://file.biolab.si/notes/]] - Direktori catatan kuliah umum / _workshop_ Orange di berbagai tempat di belahan dunia
+[[Catatan Workshop Orange|http://file.biolab.si/notes/]] - Direktori catatan kuliah umum / _workshop_ Orange di berbagai tempat di belahan dunia  
+
+[[Lanjut ke Tutorial Instalasi >|https://github.com/ranggakd/Orange_Tutorial/wiki/Instalasi]]

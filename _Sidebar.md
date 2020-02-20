@@ -5,7 +5,7 @@
 - [[Tentang Orange|Tentang]]
 - [[Tutorial Instalasi|Instalasi]]
 
+[bersambung]
 ### Pengenalan
 
 ### Eksplorasi
-[bersambung]
