@@ -16,19 +16,19 @@ Komponen Orange dinamakan _widget_ dan merupakan pembentuk _workflow_ di Orange.
 Orange berisi antarmuka kanvas dimana pengguna daoat meletakkan _widget_ dan membuat _workflow_ analisis data.  
 Secara umum bagian meja kerja Orange meliputi:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/fitur.png)
-* Canvas: 
-* Kumpulan _Widget_:
-    * Data: _widget_ utnuk input data, filter data, _sampling_, imputasi dan seleksi fitur
-    * Visualize: _widget_ untuk visualisasi secara umum (_box plot, histograms, scatter plot_) dan visualisasi data multivariat (_mosaic display, sieve diagram_)
-    * Model: serangkaian _widget_ dari pembelajaran mesin _supervised_ untuk klasifikasi dan regresi
-    * Evaluate: _widget_ untuk mengukur performa model yang terdiri dari _cross-validation, sampling-based procedures,_ dan _reliability estimation_
-    * Unsupervised: _widget_ untuk pembelajaran mesin _unsupervised_ yang terdiri dari algoritma klustering (hierarkikal dan _K-Means_) dan teknik proyeksi data (_multidimensional scaling / MDS, principal component analysis / PCA, correspondence analysis_)
-    * Add-ons:  
-        * Bioinformatics:  _widget_ untuk analisis serangkaian gen, pengayaan dan akses ke _pathway libraries_
-        * Educational: _widget_ untuk belajar konsep pembelajaran mesin
-        * Image Analytics:  _widget_ untuk bekerja dengan gambar dan _ImageNet embeddings_
-        * Text Mining:  _widget_ untuk pemrosesan bahasa (_natural language processing_ / NLP) dan penambangan teks
-        * Time Series:  _widget_ untuk analisis dan pemodelan serangkaian waktu
+* __Canvas__: grafik _frond-end_ sebagai tempat _workflow_ analisis data
+* __Kumpulan _Widget___:
+    * __Data__: _widget_ utnuk input data, filter data, _sampling_, imputasi dan seleksi fitur
+    * __Visualize__: _widget_ untuk visualisasi secara umum (_box plot, histograms, scatter plot_) dan visualisasi data multivariat (_mosaic display, sieve diagram_)
+    * __Model__: serangkaian _widget_ dari pembelajaran mesin _supervised_ untuk klasifikasi dan regresi
+    * __Evaluate__: _widget_ untuk mengukur performa model yang terdiri dari _cross-validation, sampling-based procedures,_ dan _reliability estimation_
+    * __Unsupervised__: _widget_ untuk pembelajaran mesin _unsupervised_ yang terdiri dari algoritma klustering (hierarkikal dan _K-Means_) dan teknik proyeksi data (_multidimensional scaling / MDS, principal component analysis / PCA, correspondence analysis_)
+    * __Add-ons__:  
+        * __Bioinformatics__:  _widget_ untuk analisis serangkaian gen, pengayaan dan akses ke _pathway libraries_
+        * __Educational__: _widget_ untuk belajar konsep pembelajaran mesin
+        * __Image Analytics__:  _widget_ untuk bekerja dengan gambar dan _ImageNet embeddings_
+        * __Text Mining__:  _widget_ untuk pemrosesan bahasa (_natural language processing_ / NLP) dan penambangan teks
+        * __Time Series__:  _widget_ untuk analisis dan pemodelan serangkaian waktu
         * dan yang lain-lain bisa dieksplor sesuai kebutuhan
 
 ### Lisensi
