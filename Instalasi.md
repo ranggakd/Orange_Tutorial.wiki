@@ -45,4 +45,4 @@ Instalasi pada tutorial kali ini dibagi kedalam 2 bagian, yakni instalasi langsu
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/16.PNG)  
 
 
-[[Lanjut ke Data Workflow, Widget, Channel dan Load Data >|https://github.com/ranggakd/Orange_Tutorial/wiki/Pengenalan1]]
+[[Lanjut ke Widget, Channel, Data Workflow, dan Load Data >|https://github.com/ranggakd/Orange_Tutorial/wiki/Pengenalan_01]]

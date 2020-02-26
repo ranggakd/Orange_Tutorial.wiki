@@ -5,7 +5,7 @@
 [[Tutorial Instalasi|Instalasi]] - panduan memasang Orange Data Mining
 
 ### Pengenalan
-[[Data Workflow, Widget, Channel dan Load Data|Pengenalan1]] - mengenai dasar membuat _data workflow_, menggunakan _widget dan channel_ serta cara memuat data
+[[Widget, Channel, Data Workflow, dan Load Data|Pengenalan_01]] - mengenai dasar membuat _data workflow_, menggunakan _widget dan channel_ serta cara memuat data
 
 ### Eksplorasi
 
