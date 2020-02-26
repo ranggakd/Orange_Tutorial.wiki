@@ -42,4 +42,7 @@ Instalasi pada tutorial kali ini dibagi kedalam 2 bagian, yakni instalasi langsu
 1. Pastikan terkoneksi dengan internet. Jalankan Anaconda pada komputer hingga masuk ke navigasi Anaconda. Cari Orange dan pilih `Install`.
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/17.png)
 2. Tunggu proses instalasi hingga tampilan dibawah muncul, maka instalasi berhasil.  
-    ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/16.PNG)
+    ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/16.PNG)  
+
+
+[[Lanjut ke Data Workflow, Widget, Channel dan Load Data >|https://github.com/ranggakd/Orange_Tutorial/wiki/Pengenalan1]]
