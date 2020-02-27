@@ -30,7 +30,7 @@ Untuk dokumentasi penggunaan widget yang lebih lengkap bisa diakses melalui link
 
 ### Channel  
 Channel atau _communication channel_ adalah saluran dimana data akan disalurkan antar widget sebagai sarana widget saling berkomunikasi.
-![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_channel.png)
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_channel.png)  
 Widget terbagi menjadi tiga bagian berdasarkan pembagian channelnya, yakni:
 - Input channel widget  
     memiliki input channel saja di sebelah kiri
@@ -47,10 +47,13 @@ Untuk menghapus channel widget dari _canvas_ klik kanan channel `Remove`.
 Data Workflow adalah kumpulan widget dan channel yang dirangkai sedemikian rupa untuk melakukan analisis data. Ada beberapa contoh data workflow di website Orange. Kalian juga bisa membuat data workflow sendiri sesuai kebutuhan analisis data kalian.
 
 Contoh sederhana data workflow dalam visualisasi data, seperti berikut:
-1. ad
-contoh image
+1. Kita gunakan widget File, Data Table dan Scatter Plot  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw1.png)  
+2. Kita hubungkan File ke Data Table dan Data Table ke Scatter Plot  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw2.png)  
+3. Pastikan jendela Data Table dan Scatter Plot tetap terbuka, lalu pilih/seleksi data di Data Table dengan meng-klik maka secara otomatis data yang dipilih akan ditampilkan di Scatter Plot
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw3.png)  
 
-contoh gif atur link
 
 ### Load Data
 ok lihat catetan dan video dan coba di spreadsheet
