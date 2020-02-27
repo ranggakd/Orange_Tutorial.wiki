@@ -67,4 +67,8 @@ Klik salah satu channel Data Table-Scatter Plot lalu ganti link menjadi berikut
 Maka efek visualisasi interaktif yang didapatkan akan sama.  
 
 ### Load Data
-
+Load Data pada Orange mengakomodasi file seperti excel, file berekstensi tab dan csv, serta mendukung file seperti Google Spreadsheet. Saat kamu ingin melakukan load data untuk datamu terkadang Orange menempatkannya tidak sesuai dengan ekspektasimu. Misal terdapat file Google Spreadsheet seperti berikut  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld1.png)  
+Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tautan berbagi Google Spreadsheet dan meletakkannya pada kolom URL sehingga terlihat seperti ini  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld2.png)  
+Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.
