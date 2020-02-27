@@ -71,4 +71,17 @@ Load Data pada Orange mengakomodasi file seperti excel, file berekstensi tab dan
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld1.png)  
 Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tautan berbagi Google Spreadsheet dan meletakkannya pada kolom URL sehingga terlihat seperti ini  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld2.png)  
-Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.
+Info menyatakan informasi singkat mengenai data kita. Berdasarkan data diatas, terdapat 4 baris data, 5 fitur/kolom tanpa nilai kosong, 1 atribut meta dan data tidak memiliki target kelas. Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.  
+Type | Type's Information
+--- | ---
+categorical | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
+meta | 
+ignore | 
+weight |   
+
+Role | Role's Information
+--- | ---
+continous | 
+discrete | 
+time | 
+string | 
