@@ -49,7 +49,7 @@ Data Workflow adalah kumpulan widget dan channel yang dirangkai sedemikian rupa 
 Contoh sederhana data workflow dalam visualisasi data, seperti berikut:
 1. Kita gunakan widget File, Data Table dan Scatter Plot  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw1.png)  
-2. Kita hubungkan File ke Data Table dan Data Table ke Scatter Plot  
+2. Kita hubungkan File ke Scatter Plot dan File ke Scatter Plot  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw2.png)  
 3. Pastikan jendela Data Table dan Scatter Plot tetap terbuka, lalu pilih/seleksi data di Data Table dengan meng-klik maka secara otomatis data yang dipilih akan ditampilkan di Scatter Plot
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw3.png)  
