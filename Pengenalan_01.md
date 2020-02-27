@@ -47,19 +47,23 @@ Untuk menghapus channel widget dari _canvas_ klik kanan channel `Remove`.
 Data Workflow adalah kumpulan widget dan channel yang dirangkai sedemikian rupa untuk melakukan analisis data. Ada beberapa contoh data workflow di website Orange. Kalian juga bisa membuat data workflow sendiri sesuai kebutuhan analisis data kalian.
 
 Contoh sederhana data workflow dalam visualisasi data, seperti berikut:
-1. Kita gunakan widget File, Data Table dan Scatter Plot  
+1. Kita gunakan widget File, Data Table dan Scatter Plot.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw1.png)  
-2. Kita hubungkan File ke Scatter Plot dan File ke Scatter Plot  
+2. Kita hubungkan File-Scatter Plot dan File-Data Table.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw2.png)  
-3. Pastikan jendela Data Table dan Scatter Plot tetap terbuka, lalu pilih/seleksi data di Data Table dengan meng-klik maka secara otomatis data yang dipilih akan ditampilkan di Scatter Plot
+3. Untuk melihat visualisasi klik pada Scatter Plot, sedangkan untuk melihat tabel dari data klik pada Data Table.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw3.png)  
-4. Untuk visualisasi yang lebih baik hubungkan File dengan Scatter Plot. Sementara abaikan tanda warning. Hal tersebut dikarenakan ada masalah di link input channel Scatter Plot.
+4. Untuk visualisasi yang lebih interaktif antara Data Table dengan Scatter Plot hubungkan Data Table-Scatter Plot.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw4.png)  
-Untuk membenahinya maka kita klik channel File - Scatter Plot lalu ganti hubungan link Data - Data Subset menjadi Data - Data.  
+Yang sebenarnya terjadi adalah kita menggunakan data di File sebagai acuan dan sebagian data yang kita pilih/seleksi di data table menjadi subset data dari File. Kamu bisa menemukan link yang menjelaskannya dengan klik kedua channel File-Scatter Plot dan Data Table-Scatter Plot.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw5.png)  
-Maksudnya adalah kita melakukan set data keseluruhan berdasarkan data di file.
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw6.png)  
-Lalu klik channel Data Table - Scatter Plot dan ganti hubungan link 
+5. Buka kedua jendela Data Table dan Scatter Plot dan lakukan seleksi pada Data Table. Maka secara real-time data yang ditunjuk akan terpetakan (diblok) di Scatter Plot.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw7.png)
+6. Untuk visualisasi interaktif yang sama dapat terbentuk melalui data workflow yang lain. Kita hapus channel File-Scatter Plot dan tambah satu channel lagi pada Data Table-Scatter Plot seperti dibawah ini
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw8.png)  
+Klik salah satu channel Data Table-Scatter Plot lalu ganti link menjadi berikut
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw9.png)  
+Maka efek visualisasi interaktif yang didapatkan akan sama. 
 
 ### Load Data
-ok lihat catetan dan video dan coba di spreadsheet
