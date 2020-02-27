@@ -60,10 +60,11 @@ Yang sebenarnya terjadi adalah kita menggunakan data di File sebagai acuan dan s
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw6.png)  
 5. Buka kedua jendela Data Table dan Scatter Plot dan lakukan seleksi pada Data Table. Maka secara real-time data yang ditunjuk akan terpetakan (diblok) di Scatter Plot.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw7.png)
-6. Untuk visualisasi interaktif yang sama dapat terbentuk melalui data workflow yang lain. Kita hapus channel File-Scatter Plot dan tambah satu channel lagi pada Data Table-Scatter Plot seperti dibawah ini
+6. Untuk visualisasi interaktif yang sama dapat terbentuk melalui data workflow yang lain. Kita hapus channel File-Scatter Plot dan tambah satu channel lagi pada Data Table-Scatter Plot seperti dibawah ini  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw8.png)  
 Klik salah satu channel Data Table-Scatter Plot lalu ganti link menjadi berikut
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw9.png)  
-Maka efek visualisasi interaktif yang didapatkan akan sama. 
+Maka efek visualisasi interaktif yang didapatkan akan sama.  
 
 ### Load Data
+
