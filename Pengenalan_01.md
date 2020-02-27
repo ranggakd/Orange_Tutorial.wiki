@@ -53,7 +53,13 @@ Contoh sederhana data workflow dalam visualisasi data, seperti berikut:
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw2.png)  
 3. Pastikan jendela Data Table dan Scatter Plot tetap terbuka, lalu pilih/seleksi data di Data Table dengan meng-klik maka secara otomatis data yang dipilih akan ditampilkan di Scatter Plot
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw3.png)  
-
+4. Untuk visualisasi yang lebih baik hubungkan File dengan Scatter Plot. Sementara abaikan tanda warning. Hal tersebut dikarenakan ada masalah di link input channel Scatter Plot.
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw4.png)  
+Untuk membenahinya maka kita klik channel File - Scatter Plot lalu ganti hubungan link Data - Data Subset menjadi Data - Data.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw5.png)  
+Maksudnya adalah kita melakukan set data keseluruhan berdasarkan data di file.
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_dw6.png)  
+Lalu klik channel Data Table - Scatter Plot dan ganti hubungan link 
 
 ### Load Data
 ok lihat catetan dan video dan coba di spreadsheet
