@@ -73,8 +73,8 @@ Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tauta
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld2.png)  
 Info menyatakan informasi singkat mengenai data kita. Berdasarkan data diatas, terdapat 4 baris data, 7 fitur/kolom tanpa nilai kosong, 1 atribut meta dan data tidak memiliki target kelas. Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.  
 Untuk tipe lebih jelasnya di tabel:  
-Type | Type's Information  
---- | ---  
+Type | Type's Information
+--- | ---
 categorical (C) | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
 numeric (N) | tipe data numerik (kontinyu atau diskrit) dimana data dapat diurutkan (bertingkat)
 datetime (T) | tipe data waktu
@@ -90,4 +90,4 @@ weight | Atribut kolom bobot
 Informasi singkat mengenai dataset kita dapat kita tampilkan melalui widget Data Info seperti di bawah ini:
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld3.png)
 
-Ubah role agar sesuai dengan kehendak kita melalui widget Select Column
+Ubah role agar sesuai dengan kehendak kita melalui widget Select Column lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.
