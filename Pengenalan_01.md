@@ -74,14 +74,14 @@ Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tauta
 Info menyatakan informasi singkat mengenai data kita. Berdasarkan data diatas, terdapat 4 baris data, 5 fitur/kolom tanpa nilai kosong, 1 atribut meta dan data tidak memiliki target kelas. Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.  
 Type | Type's Information
 --- | ---
-categorical | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
-meta | 
-ignore | 
-weight |   
+categorical (C) | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
+numeric (N) | tipe data numerik (kontinyu atau diskrit) dimana data dapat diurutkan (bertingkat)
+datetime (T) | tipe data waktu
+string (S) | tipe data berupa teks
 
 Role | Role's Information
 --- | ---
-continous | 
-discrete | 
-time | 
-string | 
+continous |
+meta | 
+ignore | 
+weight |   

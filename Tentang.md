@@ -45,15 +45,17 @@ Jika kamu menemui suatu kesulitan mengenai GUI (graphical user interface) Orange
 Untuk pertanyaan mengenai bagian _scripting_ Python Orange bisa menelusuri melalui [Stack Overflow](https://stackoverflow.com/questions/tagged/orange).
 
 ### Referensi
-[[Download Orange|https://orange.biolab.si/download/]] - Download software Orange disini  
-[[Youtube Orange|https://www.youtube.com/channel/UClKKWBe2SCAEyv7ZNGhIe4g]] - Saluran Youtube pembelajaran Orange  
-[[Screenshot Orange|https://orange.biolab.si/screenshots/]] - Apa saja yang bisa dilakukan Orange bisa kamu lihat disini  
-[[Dokumentasi Widget Orange|https://orange.biolab.si/widget-catalog/]] - Pelajari widget Orange lebih lengkap disini  
-[[Contoh Workflow Orange|https://orange.biolab.si/workflows/]] - Amati, coba dan eksplorasi berbagai workflow Orange disini  
-[[Dokumentasi Visual Programming Orange|https://orange-visual-programming.readthedocs.io/]] - Dokumentasi lebih dalam mengenai bagaimana melakukan _visual programming_ di antarmuka kerja Orange  
-[[Github Orange|https://github.com/biolab/orange3]] - Repository Github Orange  
-[[Dokumentasi Python3 Orange|https://docs.biolab.si//3/data-mining-library/]] - Dokumentasi untuk pengguna berpengalaman yang menggunakan Orange dalam _script_ Python3  
-[[Dokumentasi Pengembangan GUI Orange|https://orange-development.readthedocs.io/]] - Dokumentasi untuk pengguna berpengalaman mengenai GUI development dengan Python di Orange  
-[[Catatan Workshop Orange|http://file.biolab.si/notes/]] - Direktori catatan kuliah umum / _workshop_ Orange di berbagai tempat di belahan dunia  
+Tautan | Informasi
+--- | ---
+[Download Orange](https://orange.biolab.si/download/) | Download software Orange disini  
+[[Youtube Orange|https://www.youtube.com/channel/UClKKWBe2SCAEyv7ZNGhIe4g]] | Saluran Youtube pembelajaran Orange  
+[[Screenshot Orange|https://orange.biolab.si/screenshots/]] | Apa saja yang bisa dilakukan Orange bisa kamu lihat disini  
+[[Dokumentasi Widget Orange|https://orange.biolab.si/widget-catalog/]] | Pelajari widget Orange lebih lengkap disini  
+[[Contoh Workflow Orange|https://orange.biolab.si/workflows/]] | Amati, coba dan eksplorasi berbagai workflow Orange disini  
+[[Dokumentasi Visual Programming Orange|https://orange-visual-programming.readthedocs.io/]] | Dokumentasi lebih dalam mengenai bagaimana melakukan _visual programming_ di antarmuka kerja Orange  
+[[Github Orange|https://github.com/biolab/orange3]] | Repository Github Orange  
+[[Dokumentasi Python3 Orange|https://docs.biolab.si//3/data-mining-library/]] | Dokumentasi untuk pengguna berpengalaman yang menggunakan Orange dalam _script_ Python3  
+[[Dokumentasi Pengembangan GUI Orange|https://orange-development.readthedocs.io/]] | Dokumentasi untuk pengguna berpengalaman mengenai GUI development dengan Python di Orange  
+[[Catatan Workshop Orange|http://file.biolab.si/notes/]] | Direktori catatan kuliah umum / _workshop_ Orange di berbagai tempat di belahan dunia  
 
 [[Lanjut ke Tutorial Instalasi >|https://github.com/ranggakd/Orange_Tutorial/wiki/Instalasi]]
