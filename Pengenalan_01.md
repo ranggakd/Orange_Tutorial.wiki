@@ -3,6 +3,7 @@
 - [Channel](#channel)
 - [Data Workflow](#data-workflow)
 - [Load Data](#load-data)
+- [Save Image](#save-image)
 
 ### Widget
 Widget adalah unit komputasional dari Orange. Widget memiliki beberapa fungsi, seperti:
@@ -109,3 +110,11 @@ Klik Popularitas pada kolom Features lalu klik button < hingga seperti di bawah
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
 Klik Popularitas pada kolom Available Variables lalu klik button > pada kolom Target Variable hingga seperti di bawah 
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
+
+Sekarang dataset kita telah sesuai ekspektasi kita seperti di awal.
+
+### Save Image
+Caranya sangat mudah, yakni gunakanlah widget yang menyajikan visualisasi data lalu temukan tombol save di pojok kiri bawah seperti gambar berikut:  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld7.png)  
+
+[Lanjut ke Unsupervised Learning >](https://github.com/ranggakd/Orange_Tutorial/wiki/Pengenalan_02)
