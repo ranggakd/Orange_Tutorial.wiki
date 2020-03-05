@@ -69,7 +69,7 @@ Maka efek visualisasi interaktif yang didapatkan akan sama.
 ### Load Data
 Load Data pada Orange mengakomodasi file seperti excel, file berekstensi tab dan csv, serta mendukung file seperti Google Spreadsheet. Saat kamu ingin melakukan load data untuk datamu terkadang Orange menempatkannya tidak sesuai dengan ekspektasimu. Misal terdapat file Google Spreadsheet seperti berikut  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld1.png)  
-Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tautan berbagi Google Spreadsheet dan meletakkannya pada kolom URL sehingga terlihat seperti ini  
+Kita berekspektasi bahwa kolom paling kanan yakni Popularitas adalah kelas (_dependent variable_) dari suatu data dengan tujuh fitur (_independent variable_) yakni Nama hingga Tanggal Lahir. Lalu kita akan melakukan load data tersebut di widget File dengan menyalin tautan berbagi Google Spreadsheet dan meletakkannya pada kolom URL sehingga terlihat seperti ini  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld2.png)  
 Info menyatakan informasi singkat mengenai data kita. Berdasarkan data diatas, terdapat 4 baris data, 7 fitur/kolom tanpa nilai kosong, 1 atribut meta dan data tidak memiliki target kelas. Kolom type menyatakan tipe data apa, sedangkan role menyatakan data kolom tersebut digunakan sebagai apa didalam dataset.  
 Untuk tipe lebih jelasnya di tabel:
@@ -90,7 +90,13 @@ meta | Atribut meta data (indeks)
 ignore | Atribut kolom yang diabaikan
 weight | Atribut kolom bobot  
 
-Informasi singkat mengenai dataset kita dapat kita tampilkan melalui widget Data Info seperti di bawah ini:  
-![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld3.png)
+Informasi singkat mengenai dataset kita dapat kita tampilkan melalui widget `Data Info` seperti di bawah ini:  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld3.png)  
 
-Ubah role agar sesuai dengan kehendak kita melalui widget Select Column lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.
+Ubah role kolom Popularitas agar sesuai dengan kehendak kita di awal bahwa kolom Popularitas adalah kelas dari data. Perubahan dilakukan melalui widget `Select Column` lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.  
+Contoh drag kolom variabel:  
+Sebelum  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
+Contoh dengan memindah variabel ke (diabaikan sementara), lalu di pindahkan ke:  
+Sebelum  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)
