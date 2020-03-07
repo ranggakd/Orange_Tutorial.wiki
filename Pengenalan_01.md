@@ -94,7 +94,7 @@ weight | Atribut kolom bobot
 Informasi singkat mengenai dataset kita dapat kita tampilkan melalui widget `Data Info` seperti di bawah ini:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld3.png)  
 
-Ubah role kolom Popularitas agar sesuai dengan kehendak kita di awal bahwa kolom Popularitas adalah kelas dari data. Perubahan dilakukan melalui widget `Select Column` lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.  
+Ubah role kolom Popularitas agar sesuai dengan kehendak kita di awal bahwa kolom Popularitas adalah kelas dari data. Perubahan dilakukan melalui widget `Select Columns` lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.  
 Contoh drag kolom variabel:  
 Sebelum  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
