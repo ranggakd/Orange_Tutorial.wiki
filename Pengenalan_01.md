@@ -77,10 +77,10 @@ Untuk tipe lebih jelasnya di tabel:
 
 Type | Type's Information
 --- | ---
-categorical (C) | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
-numeric (N) | tipe data numerik (kontinyu atau diskrit) dimana data dapat diurutkan (bertingkat)
-datetime (T) | tipe data waktu
-string (S) | tipe data berupa teks
+categorical (__C__) | tipe data kategorical dimana data tidak dapat diurutkan (tidak bertingkat)
+numeric (__N__) | tipe data numerik (kontinyu atau diskrit) dimana data dapat diurutkan (bertingkat)
+datetime (__T__) | tipe data waktu
+string (__S__) | tipe data berupa teks
 
 Untuk role lebih jelasnya di tabel:  
 

@@ -13,7 +13,7 @@ Orange adalah _toolkit_ visualisasi data, pembelajaran mesin (_machine learning_
 Komponen Orange dinamakan _widget_ dan merupakan pembentuk _workflow_ di Orange. _Visual programming_ dilakukan melalui _workflow_ di antarmuka dengan menghubungkan _widget_. Untuk pengguna yang berpengalaman dapat menggunakan Orange sebagai _library_ Python untuk manipulasi data dan alternatif widget.
 
 ### Fitur
-Orange berisi antarmuka kanvas dimana pengguna daoat meletakkan _widget_ dan membuat _workflow_ analisis data.  
+Orange berisi antarmuka kanvas dimana pengguna dapat meletakkan _widget_ dan membuat _workflow_ analisis data.  
 Secara umum bagian meja kerja Orange meliputi:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/fitur.png)
 * __Canvas__: grafik _frond-end_ sebagai tempat _workflow_ analisis data
