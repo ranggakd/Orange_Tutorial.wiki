@@ -34,10 +34,11 @@ Dimulai dari pojok kiri kebawah.
 Maka didapatkan hasil seperti berikut:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs6.png)  
 Dimulai dari pojok kiri kebawah.  
-    - __Info__ berisikan informasi dataset setelah di clustering. Instances adalah banyak baris data, features adalah banyak fitur data, outcomes adalah banyak kolom kelas dan meta adalah banyak indeks data. Kita fokus pada outcomes. Tertera info mengatakan bahwa terdapat dua kelas.
-    - __Variable__ berisikan mengenai pilihan keterangan pada dataset sehingga memudahkan kita dalam memandang dataset setelah di clustering. Bisa di custom dan pada kasus saya di cek semua.
+    - __Info__ berisikan informasi dataset setelah di clustering. Instances adalah banyak baris data, features adalah banyak fitur data, outcomes adalah banyak kolom kelas dan meta adalah banyak indeks data. Kita fokus pada outcomes. Tertera info mengatakan bahwa terdapat dua kelas.  
+    - __Variable__ berisikan mengenai pilihan keterangan pada dataset sehingga memudahkan kita dalam memandang dataset setelah di clustering. Bisa di custom dan pada kasus saya di cek semua.  
     - __Selection__ menunjukkan seleksi pada data hasil clustering dan bisa di custom.  
-Jika kalian perhatikan, data ke-100 dan ke-101 berada dalam kelas cluster C2 (kolom Cluster) meskipun mereka berasal dari dua kelas berbeda di kolom iris. Ini menunjukkan paling tidak 2 hal. Pertama, data dengan kelas bawaan berjumlah tiga justru memiliki dua kelas saat di clustering. Kedua, informasi kedua kelas ini sebenarnya tak diharapkan dimana _unsupervised learning_ hanya akan menghasilkan kelas (kelompok) satu karena tidak adanya kelas di awal. Kolom kelas ditunjukkan oleh kolom dengan warna abu-abu tergelap, dalam kasus ini yakni iris dan Cluster.
+    
+    Jika kalian perhatikan, data ke-100 dan ke-101 berada dalam kelas cluster C2 (kolom Cluster) meskipun mereka berasal dari dua kelas berbeda di kolom iris. Ini menunjukkan paling tidak 2 hal. Pertama, data dengan kelas bawaan berjumlah tiga justru memiliki dua kelas saat di clustering. Kedua, informasi kedua kelas ini sebenarnya tak diharapkan dimana _unsupervised learning_ hanya akan menghasilkan kelas (kelompok) satu karena tidak adanya kelas di awal. Kolom kelas ditunjukkan oleh kolom dengan warna abu-abu tergelap, dalam kasus ini yakni iris dan Cluster.
 5. Kita akan membuat clustering data ini dengan visualisasi yang lebih baik. Pertama salurkan channel `File` ke `Select Columns` dan remove channel antara `File` ke `Distances`.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs7.png)  
 Lalu pastikan kita mengabaikan kolom iris dengan menaruhnya ke dalam `Available Variables` seperti berikut  
