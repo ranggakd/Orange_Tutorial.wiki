@@ -1,4 +1,6 @@
 ## Unsupervised Learning
+Singkatnya _Unsupervised Learning_ adalah pembelajaran mesin yang dilakukan tanpa adanya kelas / label dengan mengelompokkan data yang dinilai terdekat satu sama lain. Untuk penjelasan lebih lanjut dapat dilihat pada [Medium berikut](https://medium.com/machine-learning-for-humans/unsupervised-learning-f45587588294)
+
 - [Hierarchical Clustering](#hierarchical-clustering)
     - [Menggunakan Dataset Klasifikasi](#hierarchical-clustering-dataset-klasifikasi)
     - [Menggunakan Dataset Klustering](#hierarchical-clustering-dataset-klustering)
@@ -21,20 +23,20 @@ Pada keterangan Targets didapatkan bahwa ada 3 kelas bertipe kategorikal.
 Pada jendela widget `Hierarchical Clustering` saya, menampilkan info seperti dibawah.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs4.png)  
 Dimulai dari pojok kiri kebawah.  
-    - Linkage adalah cara penggabungan di Hierarchical Clustering, kalian bisa menggantinya sesuai kebutuhan kalian (karena kalimat ini sering ku sampaikan maka akan kusingkat jadi custom kedepannya).  
-    - Annotation adalah tambahan keterangan pada dendrogram kita yang terletak pada daun atau ujung kanan. Dalam kasus ini saya menggunakan kolom iris sebagai keterangan tambahannya dan tentu bisa kalian custom.
-    - Pruning disini artinya kita memotong dendrogram sesuai kedalaman yang kita butuhkan saat data terlalu banyak dan dendrogram justru tak informatif sebagaimana harusnya.
-    - Selection adalah pemilihan clustering dari hierarchical itu sendiri. Pilihan manual untuk kalian pilih sendiri dengan klik kiri pada cabang dendrogram dan klik kiri + tekan `Ctrl` untuk menambah cabang lain yang kita hendaki setelah memilih satu. Pilihan Heigh ratio berdasarkan rasio panjang keseluruhan dari dendrogram itu sendiri. Bisa kalian pilih dengan menarik garis dari sumbu vertikal atas atau bawah dan sesuaikan kebutuhan kalian. Pilihan Top N adalah memilih jumlah clustering dengan jumlah N tertinggi dan bisa kalian custom.
-    - Zoom untuk menampilkan view dendrogram dengan tingkat kebesaran seberapa.
-    - Output disini hasil dari pemilihan clustering akan dikeluarkan sebagai kolom dan peran apa. Bisa kalian custom dan di kasus ini saya masukkan ke class variable.
+    - __Linkage__ adalah cara penggabungan di Hierarchical Clustering, kalian bisa menggantinya sesuai kebutuhan kalian (karena kalimat ini sering ku sampaikan maka akan kusingkat jadi custom kedepannya).  
+    - __Annotation__ adalah tambahan keterangan pada dendrogram kita yang terletak pada daun atau ujung kanan. Dalam kasus ini saya menggunakan kolom iris sebagai keterangan tambahannya dan tentu bisa kalian custom.
+    - __Pruning__ disini artinya kita memotong dendrogram sesuai kedalaman yang kita butuhkan saat data terlalu banyak dan dendrogram justru tak informatif sebagaimana harusnya.
+    - __Selection__ adalah pemilihan clustering dari hierarchical itu sendiri. Pilihan manual untuk kalian pilih sendiri dengan klik kiri pada cabang dendrogram dan klik kiri + tekan `Ctrl` untuk menambah cabang lain yang kita hendaki setelah memilih satu. Pilihan Heigh ratio berdasarkan rasio panjang keseluruhan dari dendrogram itu sendiri. Bisa kalian pilih dengan menarik garis dari sumbu vertikal atas atau bawah dan sesuaikan kebutuhan kalian. Pilihan Top N adalah memilih jumlah clustering dengan jumlah N tertinggi dan bisa kalian custom.
+    - __Zoom__ untuk menampilkan view dendrogram dengan tingkat kebesaran seberapa.
+    - __Output__ disini hasil dari pemilihan clustering akan dikeluarkan sebagai kolom dan peran apa. Bisa kalian custom dan di kasus ini saya masukkan ke class variable.
 4. Misal kita pilih sesuai skenario sebelumnya maka kita akan melihat 2 cluster (karena jarak segmen dendrogram terbesar). Lalu salurkan `Hierarchical Clustering` ke `Data Table`.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs5.png)  
 Maka didapatkan hasil seperti berikut:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs6.png)  
 Dimulai dari pojok kiri kebawah.  
-    - Info berisikan informasi dataset setelah di clustering. Instances adalah banyak baris data, features adalah banyak fitur data, outcomes adalah banyak kolom kelas dan meta adalah banyak indeks data. Kita fokus pada outcomes. Tertera info mengatakan bahwa terdapat dua kelas.
-    - Variable berisikan mengenai pilihan keterangan pada dataset sehingga memudahkan kita dalam memandang dataset setelah di clustering. Bisa di custom dan pada kasus saya di cek semua.
-    - Selection menunjukkan seleksi pada data hasil clustering dan bisa di custom.  
+    - __Info__ berisikan informasi dataset setelah di clustering. Instances adalah banyak baris data, features adalah banyak fitur data, outcomes adalah banyak kolom kelas dan meta adalah banyak indeks data. Kita fokus pada outcomes. Tertera info mengatakan bahwa terdapat dua kelas.
+    - __Variable__ berisikan mengenai pilihan keterangan pada dataset sehingga memudahkan kita dalam memandang dataset setelah di clustering. Bisa di custom dan pada kasus saya di cek semua.
+    - __Selection__ menunjukkan seleksi pada data hasil clustering dan bisa di custom.  
 Jika kalian perhatikan, data ke-100 dan ke-101 berada dalam kelas cluster C2 (kolom Cluster) meskipun mereka berasal dari dua kelas berbeda di kolom iris. Ini menunjukkan paling tidak 2 hal. Pertama, data dengan kelas bawaan berjumlah tiga justru memiliki dua kelas saat di clustering. Kedua, informasi kedua kelas ini sebenarnya tak diharapkan dimana _unsupervised learning_ hanya akan menghasilkan kelas (kelompok) satu karena tidak adanya kelas di awal. Kolom kelas ditunjukkan oleh kolom dengan warna abu-abu tergelap, dalam kasus ini yakni iris dan Cluster.
 5. Kita akan membuat clustering data ini dengan visualisasi yang lebih baik. Pertama salurkan channel `File` ke `Select Columns` dan remove channel antara `File` ke `Distances`.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs7.png)  

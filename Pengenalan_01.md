@@ -4,6 +4,7 @@
 - [Data Workflow](#data-workflow)
 - [Load Data](#load-data)
 - [Save Image](#save-image)
+- [Tambahan](#tambahan)
 
 ### Widget
 Widget adalah unit komputasional dari Orange. Widget memiliki beberapa fungsi, seperti:
@@ -116,5 +117,9 @@ Sekarang dataset kita telah sesuai ekspektasi kita seperti di awal.
 ### Save Image
 Caranya sangat mudah, yakni gunakanlah widget yang menyajikan visualisasi data lalu temukan tombol save di pojok kiri bawah seperti gambar berikut:  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld7.png)  
+
+### Tambahan
+Ada beberapa tips untuk buat canvasmu lebih informatif seperti gambar dibawah:  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld8.png)  
 
 [Lanjut ke Unsupervised Learning >](https://github.com/ranggakd/Orange_Tutorial/wiki/Pengenalan_02)
