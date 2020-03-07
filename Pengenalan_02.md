@@ -43,9 +43,12 @@ Dimulai dari pojok kiri kebawah.
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs7.png)  
 Lalu pastikan kita mengabaikan kolom iris dengan menaruhnya ke dalam `Available Variables` seperti berikut  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs8.png)  
-Kemudian salurkan `Select Columns` ke `Distances`  
+Kemudian salurkan `Select Columns` ke `Distances` dan rapikan dengan klik icon abu-abu `#` pada pojok kiri bawah   
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs9.png)  
 Dengan pilihan opsi yang tetap sama seperti sebelumnya, kita mendapatkan data clustering dengan visual yang lebih baik pada `Data Table` berdasarkan cluster yang terpilih sebelumnya. Kali ini kita hanya mendapatkan satu kelas diskrit berjumlah dua nilai.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs10.png)  
+
+#### Hierarchical Clustering Dataset Klustering
+
 
 ### Partitional Clustering
