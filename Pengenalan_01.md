@@ -108,7 +108,7 @@ Sebelum
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
 Klik Popularitas pada kolom Features lalu klik button < hingga seperti di bawah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
-Klik Popularitas pada kolom Available Variables lalu klik button > pada kolom Target Variable hingga seperti di bawah 
+Klik Popularitas pada kolom Available Variables lalu klik button > pada kolom Target Variable hingga seperti di bawah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
 
 Sekarang dataset kita telah sesuai ekspektasi kita seperti di awal.
