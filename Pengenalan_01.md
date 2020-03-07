@@ -95,7 +95,7 @@ Informasi singkat mengenai dataset kita dapat kita tampilkan melalui widget `Dat
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld3.png)  
 
 Ubah role kolom Popularitas agar sesuai dengan kehendak kita di awal bahwa kolom Popularitas adalah kelas dari data. Perubahan dilakukan melalui widget `Select Columns` lalu drag kolom mana yang kamu pindah ke tujuan sesuai ekspektasi kita.  
-Contoh drag kolom variabel:  
+1. Contoh drag kolom variabel:  
 Sebelum  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
 Drag ke kolom Target Variable
@@ -103,11 +103,11 @@ Drag ke kolom Target Variable
 Sesudah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
 
-Contoh dengan memindah variabel ke (diabaikan sementara), lalu di pindahkan ke:  
+2. Contoh dengan memindah variabel ke `Available Variables` (diabaikan sementara), lalu di pindahkan ke `Target Variable`:  
 Sebelum  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
 Klik Popularitas pada kolom Features lalu klik button < hingga seperti di bawah  
-![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld5.png)  
 Klik Popularitas pada kolom Available Variables lalu klik button > pada kolom Target Variable hingga seperti di bawah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
 
