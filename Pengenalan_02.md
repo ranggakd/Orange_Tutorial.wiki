@@ -1,5 +1,5 @@
 ## Unsupervised Learning
-Singkatnya _Unsupervised Learning_ adalah pembelajaran mesin yang dilakukan tanpa adanya kelas / label dengan mengelompokkan data yang dinilai terdekat satu sama lain. Untuk penjelasan lebih lanjut dapat dilihat pada [Medium berikut](https://medium.com/machine-learning-for-humans/unsupervised-learning-f45587588294)
+Singkatnya _Unsupervised Learning_ adalah pembelajaran mesin yang dilakukan tanpa adanya kelas / label dengan mengelompokkan data yang dinilai terdekat satu sama lain. Untuk penjelasan lebih lanjut dapat dilihat pada [Medium berikut](https://medium.com/machine-learning-for-humans/unsupervised-learning-f45587588294).
 
 - [Hierarchical Clustering](#hierarchical-clustering)
     - [Menggunakan Dataset Klasifikasi](#hierarchical-clustering-dataset-klasifikasi)
@@ -37,8 +37,8 @@ Dimulai dari pojok kiri kebawah.
     - __Info__ berisikan informasi dataset setelah di clustering. Instances adalah banyak baris data, features adalah banyak fitur data, outcomes adalah banyak kolom kelas dan meta adalah banyak indeks data. Kita fokus pada outcomes. Tertera info mengatakan bahwa terdapat dua kelas.  
     - __Variable__ berisikan mengenai pilihan keterangan pada dataset sehingga memudahkan kita dalam memandang dataset setelah di clustering. Bisa di custom dan pada kasus saya di cek semua.  
     - __Selection__ menunjukkan seleksi pada data hasil clustering dan bisa di custom.  
-    
-    Jika kalian perhatikan, data ke-100 dan ke-101 berada dalam kelas cluster C2 (kolom Cluster) meskipun mereka berasal dari dua kelas berbeda di kolom iris. Ini menunjukkan paling tidak 2 hal. Pertama, data dengan kelas bawaan berjumlah tiga justru memiliki dua kelas saat di clustering. Kedua, informasi kedua kelas ini sebenarnya tak diharapkan dimana _unsupervised learning_ hanya akan menghasilkan kelas (kelompok) satu karena tidak adanya kelas di awal. Kolom kelas ditunjukkan oleh kolom dengan warna abu-abu tergelap, dalam kasus ini yakni iris dan Cluster.
+
+    Jika kalian perhatikan, data __ke-100__ dan __ke-101__ berada dalam kelas cluster C2 (kolom Cluster) meskipun mereka berasal dari dua kelas berbeda di kolom iris. Ini menunjukkan paling tidak 2 hal. __Pertama__, data dengan kelas bawaan memiliki tiga label justru memiliki dua label saat di clustering. __Kedua__, informasi kedua kelas ini sebenarnya tak diharapkan dimana _unsupervised learning_ hanya akan menghasilkan satu kelas (kelompok) karena tidak adanya kelas di awal. Kolom kelas ditunjukkan oleh kolom dengan warna abu-abu tergelap dan kolom meta ditunjukkan dengan waarna abu-abu terang, dalam kasus ini kolom kelas yakni iris dan Cluster. 
 5. Kita akan membuat clustering data ini dengan visualisasi yang lebih baik. Pertama salurkan channel `File` ke `Select Columns` dan remove channel antara `File` ke `Distances`.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcs7.png)  
 Lalu pastikan kita mengabaikan kolom iris dengan menaruhnya ke dalam `Available Variables` seperti berikut  
