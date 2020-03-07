@@ -100,7 +100,7 @@ Sebelum
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
 Drag ke kolom Target Variable
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld5.jpg)  
-Sesudah
+Sesudah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
 
 Contoh dengan memindah variabel ke (diabaikan sementara), lalu di pindahkan ke:  
