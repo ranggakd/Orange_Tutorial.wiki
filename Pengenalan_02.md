@@ -73,14 +73,14 @@ Jika kalian perhatikan hubungan fitur `Channel` dan `Region`, maka kalian akan m
 Terlihat bahwa pemisahan kedua cluster tak begitu baik dan sebagian besar berkumpul menjadi satu kesatuan.
 
 ### Partitional Clustering
-Partitional Clustering di Orange dapat diakomodasi dengan widget `k-Means`. Untuk penjelasan konsep Partitional Clustering dapat dilihat di [Medium berikut](). Untuk melakukan pengelempokkan data berdasarkan fitur yang dimilikinya, pertama kita harus mencari dataset. Dataset dapat berasal dari dataset yang memiliki kelas (diperuntukkan untuk klasifikasi / regresi dalam _supervised learning_) ataupun dataset yang tak memiliki kelas (diperuntukkan untuk klustering).
+Partitional Clustering di Orange dapat diakomodasi dengan widget `k-Means`. Untuk penjelasan konsep Partitional Clustering dapat dilihat di [Medium berikut](https://medium.com/sfu-cspmp/exploration-of-fundamental-clustering-algorithms-k-means-and-dbscan-eac7332cf74b). Untuk melakukan pengelempokkan data berdasarkan fitur yang dimilikinya, pertama kita harus mencari dataset. Dataset dapat berasal dari dataset yang memiliki kelas (diperuntukkan untuk klasifikasi / regresi dalam _supervised learning_) ataupun dataset yang tak memiliki kelas (diperuntukkan untuk klustering).
 
 #### Partitional Clustering Dataset Klasifikasi
 Disini kita menggunakan dataset default yakni iris.tab. Sama seperti hierarchical clustering, sebenarnya menggunakan dataset klasifikasi untuk melakukan klustering tidaklah wajar karena di awal dataset telah memiliki kelas yang mana harusnya kosong agar kita dapat mengelompokkannya berdasarkan fitur-fitur yang ada dan bukan berdasarkan dari kelas yang ada. Namun, disini kita akan belajar mengenai hasil klustering tidak selalu sesuai dengan jumlah prediksi kelas pada awalnya. Berikut urutannya:
 1. Muat data dari widget `File` lalu cek info dengan menyalurkannya ke widget `Data Info`  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_pcs1.png)  
 Pada keterangan Targets didapatkan bahwa ada 3 kelas bertipe kategorikal. 
-2. Lalu salurkan channel dari `File` ke `k-Means`. Disajikan jumlah kluster yang disediakan berupa `Fixed` (tetap) atau `From ... to ...` (jangkauan) yang dapat kalian sesuaikan kebutuhan. Di kasus ini saya memilih jangkauan dari jumlah K=2 hingga K=8. Selain itu kalian dapat melakukan kustomasi pada parameter `Initialization`. Dokumentasi lebih lengkap dapat kalian lihat pada link ini.   
+2. Lalu salurkan channel dari `File` ke `k-Means`. Disajikan jumlah kluster yang disediakan berupa `Fixed` (tetap) atau `From ... to ...` (jangkauan) yang dapat kalian sesuaikan kebutuhan. Di kasus ini saya memilih jangkauan dari jumlah K=2 hingga K=8. Selain itu kalian dapat melakukan kustomasi pada parameter `Initialization`. Dokumentasi lebih lengkap dapat kalian lihat pada [link ini](https://orange.biolab.si/widget-catalog/unsupervised/kmeans/).   
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_pcs2.png)  
 Berdasarkan `Silhouette Scores`, jumlah k pada k-Means terbaik untuk data iris adalah 2. Ini bertentangan dengan pengetahuan awal kita dengan jumlah label pada kelas iris yakni 3.  
 3. Setelah itu salurkan channel `k-Means` ke `Data Table`. Secara otomatis, widget akan memilih jumlah k dengan posisi tertinggi dari widget sebelumnya.  
@@ -104,9 +104,9 @@ Dengan pilihan opsi yang tetap sama seperti sebelumnya, kita mendapatkan data cl
 
 
 ### Data Workflows
-- [Hierarchical Clustering Dataset Klasifikasi](https://github.com/ranggakd/Orange_Tutorial/Pengenalan/)
-- [Hierarchical Clustering Dataset Klustering](https://github.com/ranggakd/Orange_Tutorial/Pengenalan/)
-- [Partitional Clustering Dataset Klasifikasi](https://github.com/ranggakd/Orange_Tutorial/Pengenalan/)
+- [Hierarchical Clustering Dataset Klasifikasi](https://github.com/ranggakd/Orange_Tutorial/blob/master/Pengenalan/HierarchicalClustering-SupervisedData.ows)
+- [Hierarchical Clustering Dataset Klustering](https://github.com/ranggakd/Orange_Tutorial/blob/master/Pengenalan/HierarchicalClustering-UnsupervisedData.ows)
+- [Partitional Clustering Dataset Klasifikasi](https://github.com/ranggakd/Orange_Tutorial/blob/master/Pengenalan/PartitionalClustering-SupervisedData.ows)
 - [Partitional Clustering Dataset Klustering](https://github.com/ranggakd/Orange_Tutorial/Pengenalan/)
 
 Setelah mencoba semua tutorial Data Workflow diatas, kalian dapat mengeksplorasi sendiri link dan widget lainnya untuk Unsupervised Learning.  
