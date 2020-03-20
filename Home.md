@@ -1,5 +1,6 @@
 ## Selamat datang di tutorial Orange Data Mining!
 
+### Outline
 Tahap | Tautan | Informasi
 --- | --- | ---
 Persiapan | [Tentang Orange](Tentang) | mengenai Orange Data Mining secara umum  

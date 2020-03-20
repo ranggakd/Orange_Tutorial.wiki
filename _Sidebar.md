@@ -1,5 +1,5 @@
 ## Navigasi
-- [[Awal|Home]]  
+- [Halaman Awal](Home)  
 
 ### Persiapan
 - [Tentang Orange](Tentang)
