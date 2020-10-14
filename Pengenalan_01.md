@@ -31,7 +31,7 @@ Saran saya penggunaan yang terbaik adalah __(3)__ dan __(4)__ dengan panel kiri 
 Untuk dokumentasi penggunaan widget yang lebih lengkap bisa diakses melalui link [[ini|https://orange.biolab.si/widget-catalog/]].
 
 ### Channel  
-Channel atau _communication channel_ adalah saluran dimana data akan disalurkan antar widget sebagai sarana widget saling berkomunikasi.
+Channel atau _communication channel_ adalah saluran dimana data akan disalurkan antar widget sebagai sarana widget saling berkomunikasi.  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_channel.png)  
 Widget terbagi menjadi tiga bagian berdasarkan pembagian channelnya, yakni:
 - Input channel widget  
