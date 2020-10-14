@@ -31,7 +31,7 @@ Instalasi pada tutorial kali ini dibagi kedalam 2 bagian, yakni instalasi langsu
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/12.PNG)
 14. Setelah selesai hilangkan cek pada kedua kotak agar tidak diarahkan pada link lalu `Finish`.
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/13.PNG)
-15. Tunggu hingga selesai lalu `Next`.
+15. Tunggu hingga selesai lalu `Next`.  
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/14.PNG)
 16. Pilih `Finish`.  
     ![Alt text](https://github.com/ranggakd/Orange_Tutorial/wiki/image/15.PNG)
