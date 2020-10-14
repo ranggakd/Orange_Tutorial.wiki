@@ -99,7 +99,7 @@ Ubah role kolom Popularitas agar sesuai dengan kehendak kita di awal bahwa kolom
 1. Contoh drag kolom variabel:  
 Sebelum  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld4.png)  
-Drag ke kolom Target Variable
+Drag ke kolom Target Variable  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld5.jpg)  
 Sesudah  
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_01_ld6.png)  
