@@ -100,7 +100,18 @@ Dengan pilihan opsi yang tetap sama seperti sebelumnya, kita mendapatkan data cl
 ![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_pcs10.png)  
 
 #### Partitional Clustering Dataset Klustering
-
+Disini kita menggunakan [dataset clustering berekstensi csv](https://archive.ics.uci.edu/ml/machine-learning-databases/00292/Wholesale%20customers%20data.csv). Berikut urutannya:
+1. Muat dataset kali ini dengan `CSV File Import`. Pilihlah lokasi file di direktorimu. Untuk mengeksplorasi, kalian dapat klik pada [Import Options](https://orange.biolab.si/widget-catalog/data/csvfileimport/) di pojok kiri bawah.  Lalu salurkan ke `Data Info`.
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus1.png)  
+2. Lalu salurkan `CSV File Import` ke `Distances` dan pilih metode pencarian jarak yang kalian butuhkan.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus2.png)  
+3. Salurkan channel `Distances` ke `Hierarchical Clustering`.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus3.png)  
+Di kasus ini, __Linkage__ adalah Ward, __Selection__ adalah Top N=2 dan __Output__ diletakkan sebagai Class variable.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus4.png)  
+4. Salurkan `Hierarchical Clustering` ke `Data Table` untuk melihat hasil pengelompokkan berdasarkan cluster.  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus5.png)  
+![](https://github.com/ranggakd/Orange_Tutorial/wiki/image/pengenalan_02_hcus6.png)  
 
 
 ### Data Workflows
