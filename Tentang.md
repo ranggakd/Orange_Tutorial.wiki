@@ -1,4 +1,5 @@
-## Outline
+## Ringkasan
+
 * [Apa itu Orange](#Orange)
 * [Fitur Orange](#Fitur)
 * [Lisensi](#Lisensi)
@@ -11,6 +12,12 @@
 Orange adalah _toolkit_ visualisasi data, pembelajaran mesin (_machine learning_) dan penambangan data (_data mining_) yang bersifat _open source_. Fiturnya adalah pemrograman visual (_visual programming front-end_) untuk analisis data secara eksploratif dan visualisasi data yang interaktif.  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Workflow-Orange3.png/800px-Workflow-Orange3.png)  
 Komponen Orange dinamakan _widget_ dan merupakan pembentuk _workflow_ di Orange. _Visual programming_ dilakukan melalui _workflow_ di antarmuka dengan menghubungkan _widget_. Untuk pengguna yang berpengalaman dapat menggunakan Orange sebagai _library_ Python untuk manipulasi data dan alternatif widget.
+
+
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
 
 ### Fitur
 Orange berisi antarmuka kanvas dimana pengguna dapat meletakkan _widget_ dan membuat _workflow_ analisis data.  
@@ -31,18 +38,43 @@ Secara umum bagian meja kerja Orange meliputi:
         * __Time Series__:  _widget_ untuk analisis dan pemodelan serangkaian waktu
         * dan yang lain-lain bisa dieksplor sesuai kebutuhan
 
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
+
 ### Lisensi
 Orange adalah sebuah rangkaian perangkat lunak komprehensif berbasis komponen untuk _machine learning_ dan _data mining_, dikembangkan oleh Laboratory Bioinformatics, Faculty of Computer dan Information Science, University of Ljubljana, Slovenia bersama dengan komunitas _open source_ dengan lisensi 	GPLv3.
+
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
 
 ### Tipe Data
 Tipe data yang didukung oleh Orange adalah Excel, file comma-tab-delimited (.xlsx, .csv, .tab), Google Spreadsheets, PostgreSQL dan basis data MSSQL. Add-ons Orange3-ImageAnalytics dapat mengimport gambar (.jpg, .tiff, .png) dan Orange3-Text dapat mengimport file teks (.txt, .docx, .pdf).
 
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
+
 ### Ekspor
 Tidak dapat mengekspor _workflow_ Orange sebagai Python _script_.
+
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
 
 ### Debugging
 Jika kamu menemui suatu kesulitan mengenai GUI (graphical user interface) Orange, kamu bisa menelusuri jawabannya melalui [Data Science Stack Exchange](https://datascience.stackexchange.com/questions/tagged/orange).  
 Untuk pertanyaan mengenai bagian _scripting_ Python Orange bisa menelusuri melalui [Stack Overflow](https://stackoverflow.com/questions/tagged/orange).
+
+<center>
+
+[kembali ke atas 👆](#ringkasan)
+</center>
 
 ### Referensi
 Tautan | Informasi
