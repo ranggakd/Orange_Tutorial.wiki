@@ -1,8 +1,8 @@
 ## Selamat datang di tutorial Orange Data Mining!
 
-### Outline
+### Ringkasan
 Tahap | Tautan | Informasi
---- | --- | ---
+---: | ---: | :---
 Persiapan | [Tentang Orange](Tentang) | mengenai Orange Data Mining secara umum  
 || [Tutorial Instalasi](Instalasi) | panduan memasang Orange Data Mining
 Pengenalan | [Widget, Channel, Data Workflow, Load Data dan Save Image](Pengenalan_01) | mengenai dasar membuat _data workflow_, menggunakan _widget dan channel_, cara memuat data dan menyimpan gambar diagram dari widget tertentu
